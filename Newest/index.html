@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#fbf7f1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Welcome to Heepo. A personal coffee companion for your beans, brews and discoveries.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Welcome to Heepo</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --canvas: #fbf7f1;
+      --parchment: #f5ece0;
+      --coffee: #7a5238;
+      --ink: #30251f;
+      --muted: #786a5f;
+      --viewport-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-synthesis: none;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      overscroll-behavior: none;
+      background: var(--canvas);
+    }
+
+    body { color: var(--ink); }
+
+    .welcome-page {
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .welcome {
+      position: relative;
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto auto;
+      gap: clamp(14px, 2.5vh, 26px);
+      width: 100%;
+      max-width: 480px;
+      height: var(--viewport-height);
+      margin: 0 auto;
+      padding: max(22px, env(safe-area-inset-top)) max(28px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(28px, env(safe-area-inset-left));
+      overflow: hidden;
+    }
+
+    @supports (height: 100dvh) {
+      .welcome { height: 100dvh; }
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    .brand-name {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 27px;
+      font-weight: 750;
+      letter-spacing: -1px;
+    }
+
+    .brand-logo {
+      display: block;
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      -webkit-user-drag: none;
+    }
+
+    .brand-note {
+      max-width: 112px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.5;
+      text-align: right;
+    }
+
+    .visual {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 0;
+      min-height: 0;
+    }
+
+    .coffee-art {
+      display: block;
+      width: 100%;
+      height: 100%;
+      max-height: 390px;
+      overflow: visible;
+      -webkit-user-drag: none;
+    }
+
+    .steam {
+      animation: steam-rise 4.8s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .steam-later { animation-delay: -2.4s; }
+
+    .intro { text-align: center; }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--coffee);
+      font-size: 12px;
+      font-weight: 650;
+      line-height: 1.4;
+      letter-spacing: 2.1px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 11.3vw, 50px);
+      font-weight: 750;
+      line-height: 1.06;
+      letter-spacing: -2px;
+    }
+
+    h1 span { color: var(--coffee); }
+
+    .description {
+      max-width: 330px;
+      margin: 18px auto 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.65;
+      text-wrap: pretty;
+    }
+
+    .actions {
+      position: relative;
+      padding-top: 8px;
+      text-align: center;
+    }
+
+    .continue-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 58px;
+      margin: 0;
+      padding: 16px 20px;
+      border: 1px solid transparent;
+      border-radius: 16px;
+      background: var(--coffee);
+      box-shadow: 0 8px 20px #7a523821;
+      color: #fff;
+      font: 600 17px/1.3 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      cursor: pointer;
+      transition: transform 150ms ease, background 150ms ease, box-shadow 150ms ease;
+      touch-action: manipulation;
+    }
+
+    @media (hover: hover) {
+      .continue-button:hover { background: #68432d; }
+    }
+
+    .continue-button:active {
+      transform: translateY(2px) scale(.985);
+      background: #65422e;
+      box-shadow: 0 3px 8px #7a52381a;
+    }
+
+    .continue-button:focus-visible {
+      outline: 3px solid #b88761;
+      outline-offset: 4px;
+    }
+
+    .continue-button:disabled { cursor: wait; }
+
+    .spinner {
+      display: none;
+      width: 17px;
+      height: 17px;
+      flex: 0 0 17px;
+      border: 2px solid #ffffff55;
+      border-top-color: white;
+      border-radius: 50%;
+      animation: spin 800ms linear infinite;
+    }
+
+    .continue-button[aria-busy="true"] .spinner { display: block; }
+
+    .closing-note {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+      letter-spacing: .2px;
+    }
+
+    .screen-reader-message {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    @keyframes steam-rise {
+      0%, 100% { opacity: .45; transform: translateY(3px); }
+      50% { opacity: .85; transform: translateY(-4px); }
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    @media (max-height: 700px) and (max-width: 599px) {
+      .welcome { gap: 14px; padding-top: max(16px, env(safe-area-inset-top)); padding-bottom: max(14px, env(safe-area-inset-bottom)); }
+      .eyebrow { margin-bottom: 9px; }
+      h1 { font-size: 39px; }
+      .description { margin-top: 12px; line-height: 1.5; }
+      .actions { padding-top: 2px; }
+      .closing-note { margin-top: 10px; }
+      .continue-button { min-height: 54px; padding-block: 14px; }
+    }
+
+    @media (max-height: 570px) and (max-width: 599px) {
+      .welcome { gap: 9px; padding-inline: max(24px, env(safe-area-inset-left)) max(24px, env(safe-area-inset-right)); }
+      .brand-logo { width: 30px; height: 30px; border-radius: 9px; }
+      .brand-name { font-size: 24px; }
+      h1 { font-size: 34px; }
+      .description { margin-top: 10px; }
+      .eyebrow { margin-bottom: 7px; font-size: 11px; }
+      .closing-note { margin-top: 8px; }
+    }
+
+    @media (min-width: 600px), (min-width: 480px) and (orientation: landscape) {
+      .welcome {
+        max-width: 1120px;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-rows: auto minmax(0, 1fr) auto;
+        column-gap: clamp(28px, 5vw, 80px);
+        padding: max(28px, env(safe-area-inset-top)) max(40px, env(safe-area-inset-right)) max(28px, env(safe-area-inset-bottom)) max(40px, env(safe-area-inset-left));
+      }
+      .brand { grid-column: 1 / -1; }
+      .brand-note { max-width: none; font-size: 13px; }
+      .visual { grid-column: 2; grid-row: 2 / 4; }
+      .coffee-art { max-height: 520px; }
+      .intro { grid-column: 1; grid-row: 2; align-self: end; text-align: left; }
+      h1 { font-size: clamp(38px, 5.2vw, 64px); }
+      .description { margin-left: 0; max-width: 350px; }
+      .actions { grid-column: 1; grid-row: 3; align-self: start; margin-bottom: clamp(0px, 12vh, 150px); }
+    }
+
+    @media (min-width: 600px) and (max-height: 540px), (min-width: 480px) and (orientation: landscape) and (max-height: 540px) {
+      .welcome { gap: 16px 28px; padding-top: max(16px, env(safe-area-inset-top)); padding-bottom: max(14px, env(safe-area-inset-bottom)); }
+      .brand-logo { width: 30px; height: 30px; border-radius: 9px; }
+      .brand-name { font-size: 24px; }
+      .intro { align-self: center; }
+      .eyebrow { margin-bottom: 7px; font-size: 11px; }
+      h1 { font-size: 36px; }
+      .description { margin-top: 10px; font-size: 16px; line-height: 1.45; }
+      .actions { margin-bottom: 0; padding-top: 0; }
+      .continue-button { min-height: 50px; padding-block: 12px; }
+      .closing-note { margin-top: 8px; }
+    }
+
+    @media (min-width: 480px) and (orientation: landscape) and (max-height: 360px) {
+      .welcome { gap: 8px 20px; padding: max(10px, env(safe-area-inset-top)) max(24px, env(safe-area-inset-right)) max(10px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left)); }
+      .brand-note { font-size: 12px; line-height: 1.25; }
+      h1 { font-size: 30px; }
+      .description { margin-top: 8px; line-height: 1.35; }
+      .continue-button { min-height: 46px; padding-block: 10px; }
+      .closing-note { margin-top: 6px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body class="welcome-page">
+  <main class="welcome" id="poura-welcome" aria-labelledby="welcome-title">
+    <header class="brand" aria-label="Heepo">
+      <div class="brand-name">
+        <img class="brand-logo" src="data:image/png;base64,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" alt="" width="36" height="36" draggable="false">
+        <span>Heepo</span>
+      </div>
+      <p class="brand-note">A little ritual.<br>A better cup.</p>
+    </header>
+
+    <div class="visual">
+      <svg class="coffee-art" viewBox="0 0 380 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="coffee-title coffee-description" focusable="false">
+        <title id="coffee-title">Your daily pour-over ritual</title>
+        <desc id="coffee-description">A warm ceramic dripper and glass coffee server, with rising steam and a few coffee beans.</desc>
+        <defs>
+          <linearGradient id="arch-fill" x1="104" y1="38" x2="293" y2="326" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#eee0cb"/>
+            <stop offset="1" stop-color="#f5ecdf"/>
+          </linearGradient>
+          <linearGradient id="ceramic-fill" x1="119" y1="111" x2="247" y2="214" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#fffefa"/>
+            <stop offset="1" stop-color="#e6d5bd"/>
+          </linearGradient>
+          <linearGradient id="coffee-fill" x1="140" y1="279" x2="236" y2="320" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#a5754c"/>
+            <stop offset="1" stop-color="#6e452e"/>
+          </linearGradient>
+          <linearGradient id="glass-fill" x1="130" y1="226" x2="242" y2="309" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#fffdf8" stop-opacity=".85"/>
+            <stop offset="1" stop-color="#fffdf8" stop-opacity=".12"/>
+          </linearGradient>
+        </defs>
+
+        <path d="M53 167C53 88 111 30 190 30C269 30 327 88 327 167V310C327 325 315 337 300 337H80C65 337 53 325 53 310V167Z" fill="url(#arch-fill)"/>
+        <path d="M68 180C68 106 115 49 190 49C265 49 312 106 312 180" stroke="#fffaf2" stroke-opacity=".75"/>
+        <circle cx="284" cy="105" r="24" fill="#fbf7f1" fill-opacity=".68"/>
+        <path d="M44 338H337" stroke="#b69a7c" stroke-opacity=".45" stroke-linecap="round"/>
+        <ellipse cx="195" cy="329" rx="100" ry="10" fill="#7a5238" fill-opacity=".09"/>
+
+        <g class="steam" stroke="#aa8664" stroke-width="2.5" stroke-linecap="round">
+          <path d="M176 100C161 85 186 81 175 64"/>
+          <path d="M201 95C186 79 213 72 200 53"/>
+        </g>
+        <path class="steam steam-later" d="M223 101C214 90 229 83 224 73" stroke="#aa8664" stroke-width="2" stroke-linecap="round"/>
+
+        <path d="M243 250H257C288 250 288 294 260 299H248" stroke="#b39c82" stroke-width="9" stroke-linecap="round"/>
+        <path d="M245 250H257C284 250 284 292 259 295H248" stroke="#fffaf2" stroke-width="4" stroke-linecap="round"/>
+        <path d="M153 231H231L237 257L258 304C264 318 255 326 241 326H140C125 326 118 316 124 303L146 257L153 231Z" fill="url(#glass-fill)" stroke="#b7a087" stroke-width="2"/>
+        <path d="M138 279C167 285 216 285 245 279L256 305C261 316 253 322 240 322H141C129 322 123 316 128 305L138 279Z" fill="url(#coffee-fill)"/>
+        <ellipse cx="191.5" cy="280" rx="53.5" ry="7" fill="#b28457"/>
+        <path d="M142 297L136 310C134 314 140 316 150 316" stroke="#fff8ed" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+        <path d="M157 242L152 259" stroke="white" stroke-opacity=".75" stroke-width="4" stroke-linecap="round"/>
+        <path d="M227 294H237M230 303H240" stroke="#f1ddbf" stroke-opacity=".65" stroke-width="1.5" stroke-linecap="round"/>
+        <ellipse cx="192" cy="232" rx="39" ry="5" fill="#f9f2e7" stroke="#b7a087" stroke-width="1.5"/>
+
+        <path d="M239 145H255C279 145 276 178 253 179H226" stroke="#bca183" stroke-width="10"/>
+        <path d="M239 145H255C275 145 273 175 252 175H230" stroke="#f9f0e0" stroke-width="5"/>
+        <path d="M116 127H259L217 214C211 226 166 226 160 214L116 127Z" fill="url(#ceramic-fill)" stroke="#ab8a66" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M135 140L168 211M159 145L178 217M188 146V219M216 145L199 217M240 138L210 211" stroke="#c7ad8a" stroke-opacity=".8" stroke-width="2.5" stroke-linecap="round"/>
+        <ellipse cx="187.5" cy="128" rx="72" ry="17" fill="#fffcf6" stroke="#ab8a66" stroke-width="1.8"/>
+        <ellipse cx="187.5" cy="129" rx="60" ry="11" fill="#c6aa86"/>
+        <ellipse cx="187.5" cy="132" rx="52" ry="8" fill="#79543a"/>
+        <path d="M152 130C170 124 208 124 225 131" stroke="#bc9164" stroke-width="2" stroke-linecap="round"/>
+        <path d="M164 225H214" stroke="#8d6949" stroke-width="3" stroke-linecap="round"/>
+        <path d="M166 229H212" stroke="#e7d6bd" stroke-width="4" stroke-linecap="round"/>
+
+        <g transform="translate(76 294) rotate(-32)">
+          <ellipse rx="11" ry="17" fill="#8d6445"/>
+          <path d="M1-13C-8-5 7 3-1 13" stroke="#e4c7a1" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(91 319) rotate(51)">
+          <ellipse rx="10" ry="15" fill="#a87c53"/>
+          <path d="M1-11C-7-4 6 3-1 11" stroke="#eed6b4" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+        <path d="M290 227C290 205 306 192 320 192C322 213 312 230 290 227Z" fill="#9a9c79" fill-opacity=".7"/>
+        <path d="M287 249C287 223 300 209 311 201" stroke="#7c8261" stroke-width="2" stroke-linecap="round"/>
+        <path d="M287 242C272 241 265 229 267 218C281 219 290 227 287 242Z" fill="#adb08d" fill-opacity=".8"/>
+        <path d="M287 242L275 229" stroke="#7c8261" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <section class="intro">
+      <p class="eyebrow">Welcome to your coffee ritual</p>
+      <h1 id="welcome-title">Brew your<br><span>own taste.</span></h1>
+      <p class="description">Keep your beans, brews and discoveries close. One good cup at a time.</p>
+    </section>
+
+    <footer class="actions">
+      <button class="continue-button" id="continue-button" type="button" aria-busy="false">
+        <span class="spinner" aria-hidden="true"></span>
+        <span id="button-label">Continue</span>
+      </button>
+      <p class="closing-note">Good coffee starts with a little curiosity.</p>
+      <p class="screen-reader-message" id="welcome-status" role="status" aria-live="polite" aria-atomic="true"></p>
+    </footer>
+  </main>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const welcome = document.getElementById("poura-welcome");
+      const continueButton = document.getElementById("continue-button");
+      const buttonLabel = document.getElementById("button-label");
+      const status = document.getElementById("welcome-status");
+      let isWaiting = false;
+      let previewTimer = null;
+
+      function updateViewportHeight() {
+        let height = window.innerHeight;
+        if (window.visualViewport) {
+          height = window.visualViewport.height;
+        }
+        welcome.style.setProperty("--viewport-height", height + "px");
+      }
+
+      function resetContinue() {
+        window.clearTimeout(previewTimer);
+        previewTimer = null;
+        isWaiting = false;
+        continueButton.disabled = false;
+        continueButton.setAttribute("aria-busy", "false");
+        buttonLabel.textContent = "Continue";
+        status.textContent = "";
+      }
+
+      function beginPoura() {
+        if (isWaiting) {
+          return;
+        }
+
+        isWaiting = true;
+        continueButton.disabled = true;
+        continueButton.setAttribute("aria-busy", "true");
+        buttonLabel.textContent = "Getting ready…";
+        status.textContent = "Getting ready for your next cup.";
+
+        const message = { action: "Ok", source: "PouraBegin" };
+        const bridge = window.webkit?.messageHandlers?.PouraStart;
+
+        try {
+          if (bridge && typeof bridge.postMessage === "function") {
+            window.webkit.messageHandlers.PouraStart.postMessage(message);
+            return;
+          }
+
+          const beginEvent = new CustomEvent("poura:begin", {
+            detail: message,
+            cancelable: true
+          });
+          const isUnhandled = window.dispatchEvent(beginEvent);
+          if (!isUnhandled) {
+            return;
+          }
+
+          previewTimer = window.setTimeout(resetContinue, 1400);
+        } catch (error) {
+          resetContinue();
+          status.textContent = "Unable to continue. Please try again.";
+        }
+      }
+
+      function preventWelcomeGesture(event) {
+        if (event.cancelable) {
+          event.preventDefault();
+        }
+      }
+
+      continueButton.addEventListener("click", beginPoura);
+
+      for (const eventName of ["touchmove", "gesturestart", "gesturechange", "gestureend", "dblclick", "contextmenu", "selectstart", "dragstart", "wheel"]) {
+        document.body.addEventListener(eventName, preventWelcomeGesture, { passive: false });
+      }
+
+      window.addEventListener("resize", updateViewportHeight);
+      if (window.visualViewport) {
+        window.visualViewport.addEventListener("resize", updateViewportHeight);
+      }
+
+      window.addEventListener("pageshow", resetContinue);
+      window.addEventListener("pagehide", () => window.clearTimeout(previewTimer));
+
+      window.PouraWelcome = Object.freeze({ reset: resetContinue });
+      updateViewportHeight();
+    })();
+  </script>
+</body>
+</html>

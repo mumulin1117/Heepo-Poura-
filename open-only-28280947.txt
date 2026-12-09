@@ -1,0 +1,40 @@
+Social Replica 仅 Open 接入文档
+项目：Poura
+App ID：28280947
+应用主题：轻暖手冲咖啡记录与风味偏好整理工具
+服务域名：https://www.pouraripple.store
+
+客户端唯一接口
+原始路径：POST /client/open-only/open
+混淆路径：POST /drip3/experience/balance/cozy
+Content-Type: application/json
+无需 Authorization。
+
+请求 Header 与 JSON 字段对照（原名 → 混淆名）
+appId → Header ratingPouroverSimple / JSON bodyMomentFlavor（必填，字符串，Header 或 JSON 二选一）
+appVersion → Header finishDetailsPreference / JSON journalPouroverRitual（必填，字符串，Header 或 JSON 二选一）
+deviceNo → Header savorSweetnessGrind / JSON blendBrewingPreference（必填，字符串，Header 或 JSON 二选一）
+pushToken → Header warmthSavorPersonal / JSON tastingFreshnessDaily（可选，字符串）
+version → warmthBrewPersonal（JSON，appVersion 的兼容写法）
+email → singleoriginMemoryFreshness（可选，JSON 邮箱）
+username → blendGentleCozy（可选，JSON 用户名）
+邮箱和用户名可同时提交；都省略时按设备号判断已有绑定。
+
+响应字段对照（原名 → 混淆名）
+code → ritualFinishDose（整数，0 表示成功）
+message → cozyGentleSingleorigin（字符串）
+isNewUser → bodyDripPourover（布尔值，设备是否尚无账号绑定）
+h5Url → detailsGrindAcidity（打开的 H5 地址）
+longtoken → brewingRoastTracker（上游 Token 对象，内部字段保留原名）
+
+调用示例（混淆路径、新设备）
+curl -X POST 'https://www.pouraripple.store/drip3/experience/balance/cozy' -H 'Content-Type: application/json' -H 'ratingPouroverSimple: 28280947' -H 'finishDetailsPreference: 1.0.0' -H 'savorSweetnessGrind: example-device-001' -d '{}'
+账号示例（替换上述 -d 的 JSON）： {"blendGentleCozy":"ExampleUser"}
+成功响应示例： {"ritualFinishDose":0,"cozyGentleSingleorigin":"ok","bodyDripPourover":true,"detailsGrindAcidity":"https://example.com/login","brewingRoastTracker":{"clientId":"example","timestamp":1700000000000,"ttl":600000}}
+
+接入步骤
+1. 启动时使用固定设备号调用。成功后使用返回的 h5Url 和 longtoken。
+2. 已获得邮箱或用户名时，使用同一设备号再次调用，将账号放入 JSON。
+
+4. 400 为参数错误，404 为项目未配置或 App ID 与混淆路径所属项目不符，第三方没有有效 URL 时使用项目配置的登录 H5 兜底，保留原 isNewUser 和有效 Token；503 表示没有可用 Token 等无法完成交付的情况。
+5. 原始路径使用原始字段；混淆路径的成功和业务错误响应均使用上述别名。

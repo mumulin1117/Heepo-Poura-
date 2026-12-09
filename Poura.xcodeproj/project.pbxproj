@@ -1,0 +1,623 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		43BE64F72E5ADF3C613A9521 /* beanArchive.m in Sources */ = {isa = PBXBuildFile; fileRef = 0D40AB1930239B9CF1913B58 /* beanArchive.m */; };
+		5E8E66738BE90F2831B79ACE /* cuppingTable.m in Sources */ = {isa = PBXBuildFile; fileRef = E1BB370F45135335C36CB420 /* cuppingTable.m */; };
+		83310A289CEBAA1BB1C39093 /* pourOverSpiral.m in Sources */ = {isa = PBXBuildFile; fileRef = C18C33C2A7A03B4C5642A7FD /* pourOverSpiral.m */; };
+		9B6DDD07718A9A1FF95D44F3 /* originMap.m in Sources */ = {isa = PBXBuildFile; fileRef = 9C3F50AD62605B6188BC18DB /* originMap.m */; };
+		AB2000000000000000000002 /* tastingDiary.m in Sources */ = {isa = PBXBuildFile; fileRef = AB1000000000000000000002 /* tastingDiary.m */; };
+		AB2000000000000000000004 /* pourRhythmSketch.m in Sources */ = {isa = PBXBuildFile; fileRef = AB1000000000000000000004 /* pourRhythmSketch.m */; };
+		AB2000000000000000000006 /* sensoryNotebook.m in Sources */ = {isa = PBXBuildFile; fileRef = AB1000000000000000000006 /* sensoryNotebook.m */; };
+		B2BD2BC22FB56FEB001700A3 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = B2BD2BC12FB56FEB001700A3 /* AppDelegate.m */; };
+		B2BD2BC52FB56FEB001700A3 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = B2BD2BC42FB56FEB001700A3 /* SceneDelegate.m */; };
+		B2BD2BCD2FB56FEE001700A3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B2BD2BCC2FB56FEE001700A3 /* Assets.xcassets */; };
+		B2BD2BD02FB56FEE001700A3 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = B2BD2BCF2FB56FEE001700A3 /* Base */; };
+		B2BD2BD32FB56FEE001700A3 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = B2BD2BD22FB56FEE001700A3 /* main.m */; };
+		C1CC78D4166D34DD4E20509D /* tastingFlight.m in Sources */ = {isa = PBXBuildFile; fileRef = 865D63A9E9A536829C24BE24 /* tastingFlight.m */; };
+		CDA000000000000000000003 /* PouraGroundsVault.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA000000000000000000002 /* PouraGroundsVault.m */; };
+		CDA000000000000000000006 /* CoffeeBean+CoreDataClass.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA000000000000000000005 /* CoffeeBean+CoreDataClass.m */; };
+		CDA000000000000000000009 /* CoffeeBean+CoreDataProperties.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA000000000000000000008 /* CoffeeBean+CoreDataProperties.m */; };
+		CDA00000000000000000000C /* BrewTry+CoreDataClass.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA00000000000000000000B /* BrewTry+CoreDataClass.m */; };
+		CDA00000000000000000000F /* BrewTry+CoreDataProperties.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA00000000000000000000E /* BrewTry+CoreDataProperties.m */; };
+		CDA000000000000000000012 /* PouraConstants.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA000000000000000000011 /* PouraConstants.m */; };
+		CDA000000000000000000015 /* PouraBeanCellar.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA000000000000000000014 /* PouraBeanCellar.m */; };
+		CDA000000000000000000018 /* PouraBrewJournal.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA000000000000000000017 /* PouraBrewJournal.m */; };
+		CDA00000000000000000001B /* PouraScreens.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA00000000000000000001A /* PouraScreens.m */; };
+		CDA00000000000000000001E /* PouraBeanShelfCell.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA00000000000000000001D /* PouraBeanShelfCell.m */; };
+		CDA000000000000000000021 /* PouraTuneTrailCell.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA000000000000000000020 /* PouraTuneTrailCell.m */; };
+		CDA000000000000000000024 /* PouraTasteMetricCard.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA000000000000000000023 /* PouraTasteMetricCard.m */; };
+		CDA000000000000000000027 /* PouraTasteDotsView.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA000000000000000000026 /* PouraTasteDotsView.m */; };
+		CDA00000000000000000002D /* PouraTheme.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA00000000000000000002C /* PouraTheme.m */; };
+		CDA000000000000000000030 /* PouraBrewClock.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA00000000000000000002F /* PouraBrewClock.m */; };
+		CDA000000000000000000033 /* PouraCraftFormKit.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA000000000000000000032 /* PouraCraftFormKit.m */; };
+		CDA000000000000000000036 /* PouraCupValueBank.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA000000000000000000035 /* PouraCupValueBank.m */; };
+		CDA000000000000000000039 /* PouraBrewCreditShelf.m in Sources */ = {isa = PBXBuildFile; fileRef = CDA000000000000000000038 /* PouraBrewCreditShelf.m */; };
+		CDA00000000000000000003B /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CDA00000000000000000003A /* StoreKit.framework */; };
+		F59A65B530C661220037B5FB /* brewTryMemoryEntity.m in Sources */ = {isa = PBXBuildFile; fileRef = F59A65AC30C661220037B5FB /* brewTryMemoryEntity.m */; };
+		F59A65B730C661220037B5FB /* pouraBrewbloomWaterMass.m in Sources */ = {isa = PBXBuildFile; fileRef = F59A65B030C661220037B5FB /* pouraBrewbloomWaterMass.m */; };
+		F59A65B830C661220037B5FB /* brewCreditProductIdentifiers.m in Sources */ = {isa = PBXBuildFile; fileRef = F59A65A430C661220037B5FB /* brewCreditProductIdentifiers.m */; };
+		F59A65B930C661220037B5FB /* brewNotebookPanel.m in Sources */ = {isa = PBXBuildFile; fileRef = F59A65A630C661220037B5FB /* brewNotebookPanel.m */; };
+		F59A65BD30C661220037B5FB /* idealCupBrewTry.m in Sources */ = {isa = PBXBuildFile; fileRef = F59A65AE30C661220037B5FB /* idealCupBrewTry.m */; };
+		F59A65BE30C661220037B5FB /* brewSelectorPanel.m in Sources */ = {isa = PBXBuildFile; fileRef = F59A65AA30C661220037B5FB /* brewSelectorPanel.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0D40AB1930239B9CF1913B58 /* beanArchive.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = beanArchive.m; sourceTree = "<group>"; };
+		36BA3F074BBCAFEA5E4D5063 /* Poura.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = Poura.entitlements; sourceTree = "<group>"; };
+		4C9AEC2EFCB4B7D5F206E53A /* originMap.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = originMap.h; sourceTree = "<group>"; };
+		6629277ADCA8ECF9D129092F /* cuppingTable.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = cuppingTable.h; sourceTree = "<group>"; };
+		865D63A9E9A536829C24BE24 /* tastingFlight.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = tastingFlight.m; sourceTree = "<group>"; };
+		9C3F50AD62605B6188BC18DB /* originMap.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = originMap.m; sourceTree = "<group>"; };
+		AB1000000000000000000001 /* tastingDiary.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = tastingDiary.h; sourceTree = "<group>"; };
+		AB1000000000000000000002 /* tastingDiary.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = tastingDiary.m; sourceTree = "<group>"; };
+		AB1000000000000000000003 /* pourRhythmSketch.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = pourRhythmSketch.h; sourceTree = "<group>"; };
+		AB1000000000000000000004 /* pourRhythmSketch.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = pourRhythmSketch.m; sourceTree = "<group>"; };
+		AB1000000000000000000005 /* sensoryNotebook.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sensoryNotebook.h; sourceTree = "<group>"; };
+		AB1000000000000000000006 /* sensoryNotebook.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = sensoryNotebook.m; sourceTree = "<group>"; };
+		AD8F5EC24611BCEBBDC00140 /* pourOverSpiral.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = pourOverSpiral.h; sourceTree = "<group>"; };
+		B2BD2BBD2FB56FEB001700A3 /* Poura.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Poura.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2BD2BC02FB56FEB001700A3 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		B2BD2BC12FB56FEB001700A3 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		B2BD2BC32FB56FEB001700A3 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		B2BD2BC42FB56FEB001700A3 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		B2BD2BCC2FB56FEE001700A3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B2BD2BCF2FB56FEE001700A3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		B2BD2BD12FB56FEE001700A3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B2BD2BD22FB56FEE001700A3 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		C18C33C2A7A03B4C5642A7FD /* pourOverSpiral.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = pourOverSpiral.m; sourceTree = "<group>"; };
+		CDA000000000000000000001 /* PouraGroundsVault.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraGroundsVault.h; sourceTree = "<group>"; };
+		CDA000000000000000000002 /* PouraGroundsVault.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraGroundsVault.m; sourceTree = "<group>"; };
+		CDA000000000000000000004 /* CoffeeBean+CoreDataClass.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "CoffeeBean+CoreDataClass.h"; sourceTree = "<group>"; };
+		CDA000000000000000000005 /* CoffeeBean+CoreDataClass.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "CoffeeBean+CoreDataClass.m"; sourceTree = "<group>"; };
+		CDA000000000000000000007 /* CoffeeBean+CoreDataProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "CoffeeBean+CoreDataProperties.h"; sourceTree = "<group>"; };
+		CDA000000000000000000008 /* CoffeeBean+CoreDataProperties.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "CoffeeBean+CoreDataProperties.m"; sourceTree = "<group>"; };
+		CDA00000000000000000000A /* BrewTry+CoreDataClass.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "BrewTry+CoreDataClass.h"; sourceTree = "<group>"; };
+		CDA00000000000000000000B /* BrewTry+CoreDataClass.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "BrewTry+CoreDataClass.m"; sourceTree = "<group>"; };
+		CDA00000000000000000000D /* BrewTry+CoreDataProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "BrewTry+CoreDataProperties.h"; sourceTree = "<group>"; };
+		CDA00000000000000000000E /* BrewTry+CoreDataProperties.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "BrewTry+CoreDataProperties.m"; sourceTree = "<group>"; };
+		CDA000000000000000000010 /* PouraConstants.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraConstants.h; sourceTree = "<group>"; };
+		CDA000000000000000000011 /* PouraConstants.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraConstants.m; sourceTree = "<group>"; };
+		CDA000000000000000000013 /* PouraBeanCellar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraBeanCellar.h; sourceTree = "<group>"; };
+		CDA000000000000000000014 /* PouraBeanCellar.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraBeanCellar.m; sourceTree = "<group>"; };
+		CDA000000000000000000016 /* PouraBrewJournal.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraBrewJournal.h; sourceTree = "<group>"; };
+		CDA000000000000000000017 /* PouraBrewJournal.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraBrewJournal.m; sourceTree = "<group>"; };
+		CDA000000000000000000019 /* PouraScreens.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraScreens.h; sourceTree = "<group>"; };
+		CDA00000000000000000001A /* PouraScreens.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraScreens.m; sourceTree = "<group>"; };
+		CDA00000000000000000001C /* PouraBeanShelfCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraBeanShelfCell.h; sourceTree = "<group>"; };
+		CDA00000000000000000001D /* PouraBeanShelfCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraBeanShelfCell.m; sourceTree = "<group>"; };
+		CDA00000000000000000001F /* PouraTuneTrailCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraTuneTrailCell.h; sourceTree = "<group>"; };
+		CDA000000000000000000020 /* PouraTuneTrailCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraTuneTrailCell.m; sourceTree = "<group>"; };
+		CDA000000000000000000022 /* PouraTasteMetricCard.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraTasteMetricCard.h; sourceTree = "<group>"; };
+		CDA000000000000000000023 /* PouraTasteMetricCard.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraTasteMetricCard.m; sourceTree = "<group>"; };
+		CDA000000000000000000025 /* PouraTasteDotsView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraTasteDotsView.h; sourceTree = "<group>"; };
+		CDA000000000000000000026 /* PouraTasteDotsView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraTasteDotsView.m; sourceTree = "<group>"; };
+		CDA00000000000000000002B /* PouraTheme.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraTheme.h; sourceTree = "<group>"; };
+		CDA00000000000000000002C /* PouraTheme.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraTheme.m; sourceTree = "<group>"; };
+		CDA00000000000000000002E /* PouraBrewClock.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraBrewClock.h; sourceTree = "<group>"; };
+		CDA00000000000000000002F /* PouraBrewClock.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraBrewClock.m; sourceTree = "<group>"; };
+		CDA000000000000000000031 /* PouraCraftFormKit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraCraftFormKit.h; sourceTree = "<group>"; };
+		CDA000000000000000000032 /* PouraCraftFormKit.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraCraftFormKit.m; sourceTree = "<group>"; };
+		CDA000000000000000000034 /* PouraCupValueBank.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraCupValueBank.h; sourceTree = "<group>"; };
+		CDA000000000000000000035 /* PouraCupValueBank.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraCupValueBank.m; sourceTree = "<group>"; };
+		CDA000000000000000000037 /* PouraBrewCreditShelf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PouraBrewCreditShelf.h; sourceTree = "<group>"; };
+		CDA000000000000000000038 /* PouraBrewCreditShelf.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PouraBrewCreditShelf.m; sourceTree = "<group>"; };
+		CDA00000000000000000003A /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		D612AD26B50A6F306727AF0A /* beanArchive.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = beanArchive.h; sourceTree = "<group>"; };
+		E1BB370F45135335C36CB420 /* cuppingTable.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = cuppingTable.m; sourceTree = "<group>"; };
+		E7DD99DA18EA2E3723961E97 /* tastingFlight.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = tastingFlight.h; sourceTree = "<group>"; };
+		F59A65A330C661220037B5FB /* brewCreditProductIdentifiers.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = brewCreditProductIdentifiers.h; sourceTree = "<group>"; };
+		F59A65A430C661220037B5FB /* brewCreditProductIdentifiers.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = brewCreditProductIdentifiers.m; sourceTree = "<group>"; };
+		F59A65A530C661220037B5FB /* brewNotebookPanel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = brewNotebookPanel.h; sourceTree = "<group>"; };
+		F59A65A630C661220037B5FB /* brewNotebookPanel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = brewNotebookPanel.m; sourceTree = "<group>"; };
+		F59A65A930C661220037B5FB /* brewSelectorPanel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = brewSelectorPanel.h; sourceTree = "<group>"; };
+		F59A65AA30C661220037B5FB /* brewSelectorPanel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = brewSelectorPanel.m; sourceTree = "<group>"; };
+		F59A65AB30C661220037B5FB /* brewTryMemoryEntity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = brewTryMemoryEntity.h; sourceTree = "<group>"; };
+		F59A65AC30C661220037B5FB /* brewTryMemoryEntity.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = brewTryMemoryEntity.m; sourceTree = "<group>"; };
+		F59A65AD30C661220037B5FB /* idealCupBrewTry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = idealCupBrewTry.h; sourceTree = "<group>"; };
+		F59A65AE30C661220037B5FB /* idealCupBrewTry.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = idealCupBrewTry.m; sourceTree = "<group>"; };
+		F59A65AF30C661220037B5FB /* pouraBrewbloomWaterMass.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = pouraBrewbloomWaterMass.h; sourceTree = "<group>"; };
+		F59A65B030C661220037B5FB /* pouraBrewbloomWaterMass.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = pouraBrewbloomWaterMass.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B2BD2BBA2FB56FEB001700A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CDA00000000000000000003B /* StoreKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8BF782B6F67EA94B1A8986B7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CDA00000000000000000003A /* StoreKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B2BD2BB42FB56FEB001700A3 = {
+			isa = PBXGroup;
+			children = (
+				B2BD2BBF2FB56FEB001700A3 /* Poura */,
+				B2BD2BBE2FB56FEB001700A3 /* Products */,
+				8BF782B6F67EA94B1A8986B7 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		B2BD2BBE2FB56FEB001700A3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B2BD2BBD2FB56FEB001700A3 /* Poura.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B2BD2BBF2FB56FEB001700A3 /* Poura */ = {
+			isa = PBXGroup;
+			children = (
+				AB1000000000000000000006 /* sensoryNotebook.m */,
+				AB1000000000000000000005 /* sensoryNotebook.h */,
+				AB1000000000000000000004 /* pourRhythmSketch.m */,
+				AB1000000000000000000003 /* pourRhythmSketch.h */,
+				AB1000000000000000000002 /* tastingDiary.m */,
+				AB1000000000000000000001 /* tastingDiary.h */,
+				6629277ADCA8ECF9D129092F /* cuppingTable.h */,
+				E1BB370F45135335C36CB420 /* cuppingTable.m */,
+				D612AD26B50A6F306727AF0A /* beanArchive.h */,
+				0D40AB1930239B9CF1913B58 /* beanArchive.m */,
+				4C9AEC2EFCB4B7D5F206E53A /* originMap.h */,
+				9C3F50AD62605B6188BC18DB /* originMap.m */,
+				AD8F5EC24611BCEBBDC00140 /* pourOverSpiral.h */,
+				C18C33C2A7A03B4C5642A7FD /* pourOverSpiral.m */,
+				E7DD99DA18EA2E3723961E97 /* tastingFlight.h */,
+				865D63A9E9A536829C24BE24 /* tastingFlight.m */,
+				B2BD2BC02FB56FEB001700A3 /* AppDelegate.h */,
+				B2BD2BC12FB56FEB001700A3 /* AppDelegate.m */,
+				B2BD2BC32FB56FEB001700A3 /* SceneDelegate.h */,
+				B2BD2BC42FB56FEB001700A3 /* SceneDelegate.m */,
+				CDA0000000000000000003E8 /* CoreData */,
+				CDA0000000000000000003E9 /* Models */,
+				CDA0000000000000000003EA /* Managers */,
+				CDA0000000000000000003EB /* ViewControllers */,
+				CDA0000000000000000003EC /* Views */,
+				CDA0000000000000000003ED /* Utils */,
+				B2BD2BCC2FB56FEE001700A3 /* Assets.xcassets */,
+				B2BD2BCE2FB56FEE001700A3 /* LaunchScreen.storyboard */,
+				B2BD2BD12FB56FEE001700A3 /* Info.plist */,
+				B2BD2BD22FB56FEE001700A3 /* main.m */,
+				36BA3F074BBCAFEA5E4D5063 /* Poura.entitlements */,
+			);
+			path = Poura;
+			sourceTree = "<group>";
+		};
+		CDA0000000000000000003E8 /* CoreData */ = {
+			isa = PBXGroup;
+			children = (
+				F59A65A330C661220037B5FB /* brewCreditProductIdentifiers.h */,
+				F59A65A430C661220037B5FB /* brewCreditProductIdentifiers.m */,
+				F59A65A530C661220037B5FB /* brewNotebookPanel.h */,
+				F59A65A630C661220037B5FB /* brewNotebookPanel.m */,
+				F59A65A930C661220037B5FB /* brewSelectorPanel.h */,
+				F59A65AA30C661220037B5FB /* brewSelectorPanel.m */,
+				F59A65AB30C661220037B5FB /* brewTryMemoryEntity.h */,
+				F59A65AC30C661220037B5FB /* brewTryMemoryEntity.m */,
+				F59A65AD30C661220037B5FB /* idealCupBrewTry.h */,
+				F59A65AE30C661220037B5FB /* idealCupBrewTry.m */,
+				F59A65AF30C661220037B5FB /* pouraBrewbloomWaterMass.h */,
+				F59A65B030C661220037B5FB /* pouraBrewbloomWaterMass.m */,
+				CDA000000000000000000001 /* PouraGroundsVault.h */,
+				CDA000000000000000000002 /* PouraGroundsVault.m */,
+				CDA000000000000000000004 /* CoffeeBean+CoreDataClass.h */,
+				CDA000000000000000000005 /* CoffeeBean+CoreDataClass.m */,
+				CDA000000000000000000007 /* CoffeeBean+CoreDataProperties.h */,
+				CDA000000000000000000008 /* CoffeeBean+CoreDataProperties.m */,
+				CDA00000000000000000000A /* BrewTry+CoreDataClass.h */,
+				CDA00000000000000000000B /* BrewTry+CoreDataClass.m */,
+				CDA00000000000000000000D /* BrewTry+CoreDataProperties.h */,
+				CDA00000000000000000000E /* BrewTry+CoreDataProperties.m */,
+			);
+			path = CoreData;
+			sourceTree = "<group>";
+		};
+		CDA0000000000000000003E9 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CDA000000000000000000010 /* PouraConstants.h */,
+				CDA000000000000000000011 /* PouraConstants.m */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CDA0000000000000000003EA /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				CDA000000000000000000013 /* PouraBeanCellar.h */,
+				CDA000000000000000000014 /* PouraBeanCellar.m */,
+				CDA000000000000000000016 /* PouraBrewJournal.h */,
+				CDA000000000000000000017 /* PouraBrewJournal.m */,
+				CDA000000000000000000034 /* PouraCupValueBank.h */,
+				CDA000000000000000000035 /* PouraCupValueBank.m */,
+				CDA000000000000000000037 /* PouraBrewCreditShelf.h */,
+				CDA000000000000000000038 /* PouraBrewCreditShelf.m */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		CDA0000000000000000003EB /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				CDA000000000000000000019 /* PouraScreens.h */,
+				CDA00000000000000000001A /* PouraScreens.m */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		CDA0000000000000000003EC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CDA00000000000000000001C /* PouraBeanShelfCell.h */,
+				CDA00000000000000000001D /* PouraBeanShelfCell.m */,
+				CDA00000000000000000001F /* PouraTuneTrailCell.h */,
+				CDA000000000000000000020 /* PouraTuneTrailCell.m */,
+				CDA000000000000000000022 /* PouraTasteMetricCard.h */,
+				CDA000000000000000000023 /* PouraTasteMetricCard.m */,
+				CDA000000000000000000025 /* PouraTasteDotsView.h */,
+				CDA000000000000000000026 /* PouraTasteDotsView.m */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		CDA0000000000000000003ED /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				CDA00000000000000000002B /* PouraTheme.h */,
+				CDA00000000000000000002C /* PouraTheme.m */,
+				CDA00000000000000000002E /* PouraBrewClock.h */,
+				CDA00000000000000000002F /* PouraBrewClock.m */,
+				CDA000000000000000000031 /* PouraCraftFormKit.h */,
+				CDA000000000000000000032 /* PouraCraftFormKit.m */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B2BD2BBC2FB56FEB001700A3 /* Poura */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B2BD2BEC2FB56FEE001700A3 /* Build configuration list for PBXNativeTarget "Poura" */;
+			buildPhases = (
+				B2BD2BB92FB56FEB001700A3 /* Sources */,
+				B2BD2BBA2FB56FEB001700A3 /* Frameworks */,
+				B2BD2BBB2FB56FEB001700A3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Poura;
+			productName = Poura;
+			productReference = B2BD2BBD2FB56FEB001700A3 /* Poura.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B2BD2BB52FB56FEB001700A3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					B2BD2BBC2FB56FEB001700A3 = {
+						CreatedOnToolsVersion = 15.3;
+						SystemCapabilities = {
+							com.apple.Push = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = B2BD2BB82FB56FEB001700A3 /* Build configuration list for PBXProject "Poura" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B2BD2BB42FB56FEB001700A3;
+			productRefGroup = B2BD2BBE2FB56FEB001700A3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B2BD2BBC2FB56FEB001700A3 /* Poura */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B2BD2BBB2FB56FEB001700A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2BD2BCD2FB56FEE001700A3 /* Assets.xcassets in Resources */,
+				B2BD2BD02FB56FEE001700A3 /* Base in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B2BD2BB92FB56FEB001700A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB2000000000000000000002 /* tastingDiary.m in Sources */,
+				AB2000000000000000000004 /* pourRhythmSketch.m in Sources */,
+				AB2000000000000000000006 /* sensoryNotebook.m in Sources */,
+				CDA000000000000000000003 /* PouraGroundsVault.m in Sources */,
+				CDA000000000000000000006 /* CoffeeBean+CoreDataClass.m in Sources */,
+				F59A65B530C661220037B5FB /* brewTryMemoryEntity.m in Sources */,
+				F59A65B730C661220037B5FB /* pouraBrewbloomWaterMass.m in Sources */,
+				F59A65B830C661220037B5FB /* brewCreditProductIdentifiers.m in Sources */,
+				F59A65B930C661220037B5FB /* brewNotebookPanel.m in Sources */,
+				F59A65BD30C661220037B5FB /* idealCupBrewTry.m in Sources */,
+				F59A65BE30C661220037B5FB /* brewSelectorPanel.m in Sources */,
+				CDA000000000000000000009 /* CoffeeBean+CoreDataProperties.m in Sources */,
+				CDA00000000000000000000C /* BrewTry+CoreDataClass.m in Sources */,
+				CDA00000000000000000000F /* BrewTry+CoreDataProperties.m in Sources */,
+				CDA000000000000000000012 /* PouraConstants.m in Sources */,
+				CDA000000000000000000015 /* PouraBeanCellar.m in Sources */,
+				CDA000000000000000000018 /* PouraBrewJournal.m in Sources */,
+				CDA000000000000000000036 /* PouraCupValueBank.m in Sources */,
+				CDA000000000000000000039 /* PouraBrewCreditShelf.m in Sources */,
+				CDA00000000000000000001B /* PouraScreens.m in Sources */,
+				CDA00000000000000000001E /* PouraBeanShelfCell.m in Sources */,
+				CDA000000000000000000021 /* PouraTuneTrailCell.m in Sources */,
+				CDA000000000000000000024 /* PouraTasteMetricCard.m in Sources */,
+				CDA000000000000000000027 /* PouraTasteDotsView.m in Sources */,
+				CDA00000000000000000002D /* PouraTheme.m in Sources */,
+				CDA000000000000000000030 /* PouraBrewClock.m in Sources */,
+				CDA000000000000000000033 /* PouraCraftFormKit.m in Sources */,
+				B2BD2BC22FB56FEB001700A3 /* AppDelegate.m in Sources */,
+				B2BD2BD32FB56FEE001700A3 /* main.m in Sources */,
+				B2BD2BC52FB56FEB001700A3 /* SceneDelegate.m in Sources */,
+				5E8E66738BE90F2831B79ACE /* cuppingTable.m in Sources */,
+				43BE64F72E5ADF3C613A9521 /* beanArchive.m in Sources */,
+				9B6DDD07718A9A1FF95D44F3 /* originMap.m in Sources */,
+				83310A289CEBAA1BB1C39093 /* pourOverSpiral.m in Sources */,
+				C1CC78D4166D34DD4E20509D /* tastingFlight.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		B2BD2BCE2FB56FEE001700A3 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B2BD2BCF2FB56FEE001700A3 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		B2BD2BEA2FB56FEE001700A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		B2BD2BEB2FB56FEE001700A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B2BD2BED2FB56FEE001700A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Poura/Poura.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Poura/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Heepo;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.coffee.Poura;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B2BD2BEE2FB56FEE001700A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Poura/Poura.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Poura/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Heepo;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.coffee.Poura;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B2BD2BB82FB56FEB001700A3 /* Build configuration list for PBXProject "Poura" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2BD2BEA2FB56FEE001700A3 /* Debug */,
+				B2BD2BEB2FB56FEE001700A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B2BD2BEC2FB56FEE001700A3 /* Build configuration list for PBXNativeTarget "Poura" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2BD2BED2FB56FEE001700A3 /* Debug */,
+				B2BD2BEE2FB56FEE001700A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B2BD2BB52FB56FEB001700A3 /* Project object */;
+}
